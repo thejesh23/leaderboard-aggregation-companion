@@ -1,0 +1,12 @@
+{
+  "title": "Companion archive for: Choosing a Language Model from a Leaderboard: Held-Out Regret and Rank Reversal of Ten Aggregation Rules",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "<p>Score matrices, analysis plan, code and results for a comparison of ten leaderboard aggregation rules on three public suites (Open LLM Leaderboard v1 and v2, MTEB). Each rule is scored on the regret of the model it picks for a hidden benchmark family, and on how often it reverses a pair of models when another model is removed or a near-copy is added. No model was run for the study.</p><p>License: code MIT; results and text CC BY 4.0. The benchmark scores and model metadata in <code>data/</code> come from public third-party datasets and are not relicensed; see <code>THIRD_PARTY.md</code>.</p>",
+  "creators": [
+    {"name": "Avula, Thejesh", "affiliation": "Microsoft Corporation, Seattle, WA, USA", "orcid": "0009-0009-6219-9071"}
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["leaderboards", "large language models", "rank aggregation", "rank reversal", "model selection", "benchmark evaluation"]
+}

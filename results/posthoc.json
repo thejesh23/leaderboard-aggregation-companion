@@ -1,0 +1,260 @@
+{
+ "v1": {
+  "same_pick_as_mean": {
+   "mean": 1.0,
+   "geometric": 0.969,
+   "zscore": 0.856,
+   "borda": 0.772,
+   "copeland": 0.715,
+   "topsis": 0.839,
+   "edas": 0.879,
+   "vikor": 0.824,
+   "anchor_z": 0.865,
+   "anchor_pct": 0.817,
+   "pc1": 0.871,
+   "geometric_s": 0.969,
+   "topsis_mm": 0.861,
+   "vikor_0": 0.762,
+   "vikor_1": 0.889
+  },
+  "regret_gap_when_different": {
+   "mean": null,
+   "geometric": 4.39,
+   "zscore": -1.4,
+   "borda": -1.59,
+   "copeland": -1.4,
+   "topsis": 3.5,
+   "edas": 3.18,
+   "vikor": 1.09,
+   "anchor_z": -1.65,
+   "anchor_pct": -2.4,
+   "pc1": -2.1,
+   "geometric_s": 4.37,
+   "topsis_mm": 0.43,
+   "vikor_0": 1.83,
+   "vikor_1": -1.64
+  },
+  "weight_share": {
+   "mean": {
+    "ARC": 0.144,
+    "GSM8K": 0.316,
+    "HellaSwag": 0.14,
+    "MMLU": 0.165,
+    "TruthfulQA": 0.14,
+    "Winogrande": 0.095
+   },
+   "topsis": {
+    "ARC": 0.135,
+    "GSM8K": 0.39,
+    "HellaSwag": 0.099,
+    "MMLU": 0.16,
+    "TruthfulQA": 0.145,
+    "Winogrande": 0.071
+   },
+   "edas": {
+    "ARC": 0.125,
+    "GSM8K": 0.432,
+    "HellaSwag": 0.092,
+    "MMLU": 0.15,
+    "TruthfulQA": 0.135,
+    "Winogrande": 0.065
+   }
+  },
+  "variance_share_family_rule_interaction": {
+   "points": [
+    0.968,
+    0.01,
+    0.022
+   ],
+   "sd_units": [
+    0.94,
+    0.022,
+    0.038
+   ]
+  },
+  "family_mean": {
+   "ARC": 59.2,
+   "GSM8K": 37.7,
+   "HellaSwag": 79.2,
+   "MMLU": 56.7,
+   "TruthfulQA": 53.4,
+   "Winogrande": 75.6
+  }
+ },
+ "mteb": {
+  "same_pick_as_mean": {
+   "mean": 1.0,
+   "geometric": 0.913,
+   "zscore": 0.925,
+   "borda": 0.743,
+   "copeland": 0.736,
+   "topsis": 0.761,
+   "edas": 0.917,
+   "vikor": 0.671,
+   "anchor_z": 0.928,
+   "anchor_pct": 0.707,
+   "pc1": 0.942,
+   "geometric_s": 0.913,
+   "topsis_mm": 0.765,
+   "vikor_0": 0.55,
+   "vikor_1": 0.914
+  },
+  "regret_gap_when_different": {
+   "mean": null,
+   "geometric": 1.33,
+   "zscore": 0.28,
+   "borda": 1.29,
+   "copeland": 0.66,
+   "topsis": 2.02,
+   "edas": 1.78,
+   "vikor": 2.02,
+   "anchor_z": 0.76,
+   "anchor_pct": 1.38,
+   "pc1": 0.53,
+   "geometric_s": 1.33,
+   "topsis_mm": 1.66,
+   "vikor_0": 2.2,
+   "vikor_1": 0.75
+  },
+  "weight_share": {
+   "mean": {
+    "Classification": 0.171,
+    "Clustering": 0.13,
+    "PairClassification": 0.155,
+    "Reranking": 0.06,
+    "Retrieval": 0.245,
+    "STS": 0.163,
+    "Summarization": 0.077
+   },
+   "topsis": {
+    "Classification": 0.124,
+    "Clustering": 0.152,
+    "PairClassification": 0.108,
+    "Reranking": 0.074,
+    "Retrieval": 0.283,
+    "STS": 0.117,
+    "Summarization": 0.143
+   },
+   "edas": {
+    "Classification": 0.123,
+    "Clustering": 0.151,
+    "PairClassification": 0.106,
+    "Reranking": 0.072,
+    "Retrieval": 0.292,
+    "STS": 0.115,
+    "Summarization": 0.141
+   }
+  },
+  "variance_share_family_rule_interaction": {
+   "points": [
+    0.944,
+    0.023,
+    0.033
+   ],
+   "sd_units": [
+    0.968,
+    0.016,
+    0.017
+   ]
+  },
+  "family_mean": {
+   "Classification": 77.2,
+   "Clustering": 47.7,
+   "PairClassification": 80.5,
+   "Reranking": 45.8,
+   "Retrieval": 46.3,
+   "STS": 78.4,
+   "Summarization": 30.3
+  }
+ },
+ "v2": {
+  "same_pick_as_mean": {
+   "mean": 1.0,
+   "geometric": 0.915,
+   "zscore": 0.758,
+   "borda": 0.682,
+   "copeland": 0.673,
+   "topsis": 0.825,
+   "edas": 0.837,
+   "vikor": 0.733,
+   "anchor_z": 0.763,
+   "anchor_pct": 0.711,
+   "pc1": 0.753,
+   "geometric_s": 0.913,
+   "topsis_mm": 0.763,
+   "vikor_0": 0.676,
+   "vikor_1": 0.768
+  },
+  "regret_gap_when_different": {
+   "mean": null,
+   "geometric": -1.29,
+   "zscore": 1.04,
+   "borda": 2.22,
+   "copeland": -0.02,
+   "topsis": -0.1,
+   "edas": -0.74,
+   "vikor": 2.42,
+   "anchor_z": 0.91,
+   "anchor_pct": 1.97,
+   "pc1": 0.61,
+   "geometric_s": -1.35,
+   "topsis_mm": 1.5,
+   "vikor_0": 3.12,
+   "vikor_1": 0.91
+  },
+  "weight_share": {
+   "mean": {
+    "BBH": 0.167,
+    "GPQA": 0.058,
+    "IFEval": 0.301,
+    "MATH": 0.219,
+    "MMLU-Pro": 0.188,
+    "MuSR": 0.068
+   },
+   "topsis": {
+    "BBH": 0.117,
+    "GPQA": 0.067,
+    "IFEval": 0.211,
+    "MATH": 0.358,
+    "MMLU-Pro": 0.187,
+    "MuSR": 0.059
+   },
+   "edas": {
+    "BBH": 0.104,
+    "GPQA": 0.059,
+    "IFEval": 0.198,
+    "MATH": 0.417,
+    "MMLU-Pro": 0.172,
+    "MuSR": 0.051
+   }
+  },
+  "variance_share_family_rule_interaction": {
+   "points": [
+    0.948,
+    0.003,
+    0.048
+   ],
+   "sd_units": [
+    0.893,
+    0.011,
+    0.097
+   ]
+  },
+  "family_mean": {
+   "BBH": 49.2,
+   "GPQA": 30.1,
+   "IFEval": 46.4,
+   "MATH": 16.1,
+   "MMLU-Pro": 33.4,
+   "MuSR": 40.8
+  }
+ },
+ "copeland_reversal_percent_on_noise_by_K": {
+  "3": 0.0,
+  "4": 8.85,
+  "5": 0.0,
+  "6": 17.8,
+  "7": 0.0,
+  "8": 23.62
+ }
+}

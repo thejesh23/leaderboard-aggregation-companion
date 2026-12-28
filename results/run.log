@@ -1,0 +1,285 @@
+Sun Dec 27 13:32:27 PST 2026 free; starting on the run machine
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the 'venv/bin/python3 -m pip install --upgrade pip' command.
+all rule tests passed; removal reversal rates on uniform noise: {'zscore': 0.525, 'borda': 0.11, 'topsis': 0.665, 'edas': 0.505, 'vikor': 0.47, 'topsis_mm': 0.33, 'vikor_0': 0.375, 'vikor_1': 0.305}
+companion/scripts/study.py:81: RuntimeWarning: divide by zero encountered in matmul
+  out["pc1"] = S @ (v * np.sign(v.sum() or 1))
+companion/scripts/study.py:81: RuntimeWarning: overflow encountered in matmul
+  out["pc1"] = S @ (v * np.sign(v.sum() or 1))
+companion/scripts/study.py:81: RuntimeWarning: invalid value encountered in matmul
+  out["pc1"] = S @ (v * np.sign(v.sum() or 1))
+1/3035 v1__panel10 5.1s
+2/3035 v1__age_old 5.2s
+3/3035 v1__panel25 5.3s
+4/3035 v1__age_new 5.3s
+5/3035 v1__point 5.4s
+6/3035 v1__free 5.4s
+7/3035 v1__zeros 5.4s
+8/3035 v2__point 5.4s
+9/3035 v2__zeros 5.5s
+10/3035 v1__panel100 5.6s
+companion/scripts/study.py:51: RuntimeWarning: invalid value encountered in log
+  if want("geometric"): out["geometric"] = np.log(Z + 1).mean(2)
+companion/scripts/study.py:52: RuntimeWarning: invalid value encountered in log
+  if want("geometric_s"): out["geometric_s"] = np.log(Z + .01).mean(2)   # smaller shift
+companion/scripts/study.py:135: RuntimeWarning: invalid value encountered in divide
+  top = s == s.max(1, keepdims=True); d = best - (y * top).sum(1) / top.sum(1)
+11/3035 v2__altblock 6.1s
+12/3035 v2__panel10 5.1s
+13/3035 v2__free 5.4s
+14/3035 v2__panel25 5.3s
+15/3035 v2__age_new 5.3s
+16/3035 v2__age_old 5.3s
+17/3035 v2__panel100 5.6s
+18/3035 mteb__altblock 6.3s
+19/3035 mteb__point 6.4s
+20/3035 mteb__zeros 6.3s
+22/3035 v1__pool5 1.5s
+24/3035 mteb__free 6.4s
+27/3035 v1__pool10 2.5s
+28/3035 v1__band 2.3s
+32/3035 v2__pool10 2.5s
+33/3035 v2__band 2.4s
+38/3035 v2__pool5 1.5s
+45/3035 mteb__pool5 1.7s
+47/3035 mteb__pool10 2.8s
+65/3035 v2__pool40 14.0s
+67/3035 v1__pool40 14.1s
+170/3035 mteb__pool40 16.6s
+200/3035 v1__boot0168 0.3s
+289/3035 v2__subtask 19.2s
+400/3035 v1__boot0366 0.3s
+600/3035 v1__boot0566 0.3s
+663/3035 mteb__subtask 21.6s
+738/3035 v1__subtask 28.6s
+800/3035 v1__boot0764 0.3s
+1000/3035 v1__boot0964 0.3s
+1200/3035 v2__boot0164 0.3s
+1400/3035 v2__boot0364 0.3s
+1600/3035 v2__boot0564 0.3s
+1800/3035 v2__boot0764 0.3s
+2000/3035 v2__boot0964 0.3s
+2200/3035 mteb__boot0164 0.3s
+2400/3035 mteb__boot0364 0.3s
+2600/3035 mteb__boot0564 0.3s
+2800/3035 mteb__boot0764 0.3s
+3000/3035 mteb__boot0964 0.3s
+DONE cells=3035 failed=0 wall=73s
+suite        rule  regret  delta  A_lo  A_hi  B_lo  B_hi  p_holm  rho  tie  rev_remove  win_remove  rev_copy  win_copy
+   v1        mean    4.22    NaN   NaN   NaN   NaN   NaN     NaN 0.85 0.00        0.00        0.00      0.00      0.00
+   v1   geometric    4.37   0.14  0.01  0.39 -0.03  0.55    0.25 0.83 0.00        0.00        0.00      0.00      0.00
+   v1      zscore    4.04  -0.18 -0.45  0.03 -0.71  0.31    0.35 0.86 0.00       17.39        0.53     15.81      0.51
+   v1       borda    3.88  -0.35 -0.79  0.02 -1.16  0.19    0.33 0.86 0.06       17.12        0.34     19.08      0.41
+   v1    copeland    3.86  -0.37 -0.92  0.18 -1.27  0.47    0.35 0.86 0.05        1.23        0.01      1.17      0.02
+   v1      topsis    4.85   0.63  0.18  1.20 -0.09  1.82    0.02 0.82 0.00       20.53        0.75     16.36      0.65
+   v1        edas    4.64   0.41  0.13  0.72 -0.14  1.01    0.03 0.84 0.00       23.62        0.72     23.83      0.70
+   v1       vikor    4.45   0.22 -0.05  0.68 -0.22  1.13    0.35 0.84 0.00       12.36        0.63      2.68      0.07
+   v1    anchor_z    4.04  -0.18 -0.44  0.01 -0.70  0.26    0.34 0.86 0.00        0.00        0.00      0.00      0.00
+   v1  anchor_pct    3.81  -0.42 -0.85 -0.02 -1.21  0.12    0.25 0.86 0.03        0.00        0.00      0.00      0.00
+   v1         pc1    3.99  -0.23 -0.52 -0.04 -0.79  0.19     NaN 0.86 0.00        0.00        0.00      0.00      0.00
+   v1 geometric_s    4.37   0.14  0.01  0.39 -0.03  0.55     NaN 0.82 0.00        0.00        0.00      0.00      0.00
+   v1   topsis_mm    4.30   0.08 -0.16  0.47 -0.30  0.75     NaN 0.86 0.00        9.09        0.40      1.28      0.11
+   v1     vikor_0    4.67   0.44  0.10  1.05 -0.07  1.57     NaN 0.78 0.00       14.08        0.83      5.41      0.11
+   v1     vikor_1    4.07  -0.15 -0.39  0.03 -0.57  0.23     NaN 0.86 0.00        7.47        0.21      0.84      0.05
+ mteb        mean    1.62    NaN   NaN   NaN   NaN   NaN     NaN 0.84 0.00        0.00        0.00      0.00      0.00
+ mteb   geometric    1.78   0.17 -0.09  0.54 -0.14  0.60    0.98 0.83 0.00        0.00        0.00      0.00      0.00
+ mteb      zscore    1.68   0.06 -0.14  0.28 -0.23  0.35    0.98 0.84 0.00       17.80        0.62     15.48      0.46
+ mteb       borda    1.95   0.34 -0.12  1.02 -0.21  1.20    0.98 0.84 0.07       11.08        0.21     11.95      0.30
+ mteb    copeland    1.81   0.20 -0.17  0.60 -0.22  0.72    0.98 0.84 0.17        0.00        0.00      0.00      0.00
+ mteb      topsis    2.12   0.50  0.03  1.11 -0.06  1.46    0.29 0.82 0.00       20.62        0.81     12.68      0.43
+ mteb        edas    1.83   0.21 -0.03  0.57 -0.08  0.71    0.91 0.83 0.00       20.80        0.27     20.22      0.33
+ mteb       vikor    2.23   0.61  0.06  1.42 -0.04  1.78    0.29 0.82 0.00       16.34        2.09      4.62      0.36
+ mteb    anchor_z    1.70   0.08 -0.12  0.34 -0.22  0.42    0.98 0.84 0.00        0.00        0.00      0.00      0.00
+ mteb  anchor_pct    2.03   0.41 -0.11  0.99 -0.27  1.30    0.98 0.84 0.06        0.00        0.00      0.00      0.00
+ mteb         pc1    1.65   0.03 -0.16  0.27 -0.27  0.33     NaN 0.84 0.00        0.00        0.00      0.00      0.00
+ mteb geometric_s    1.78   0.17 -0.09  0.54 -0.14  0.60     NaN 0.83 0.00        0.00        0.00      0.00      0.00
+ mteb   topsis_mm    2.00   0.39 -0.01  0.99 -0.10  1.20     NaN 0.84 0.00       12.74        1.45      2.85      0.27
+ mteb     vikor_0    2.51   0.89  0.17  1.89  0.04  2.36     NaN 0.79 0.00       17.48        3.30      5.91      0.45
+ mteb     vikor_1    1.72   0.11 -0.11  0.36 -0.19  0.46     NaN 0.84 0.00       10.10        0.52      1.82      0.04
+   v2        mean    5.87    NaN   NaN   NaN   NaN   NaN     NaN 0.77 0.00        0.00        0.00      0.00      0.00
+   v2   geometric    5.76  -0.11 -0.35  0.09 -0.47  0.20    1.00 0.77 0.00        0.00        0.00      0.00      0.00
+   v2      zscore    6.14   0.27 -0.39  1.08 -1.07  2.16    1.00 0.78 0.00       24.00        0.48     21.76      0.58
+   v2       borda    6.56   0.69 -0.04  1.67 -0.70  2.73    0.58 0.78 0.06       23.57        0.25     26.13      0.44
+   v2    copeland    5.91   0.04 -0.59  0.65 -1.15  1.53    1.00 0.79 0.06        2.40        0.01      2.08      0.02
+   v2      topsis    5.86  -0.01 -0.65  0.43 -1.57  0.85    1.00 0.76 0.00       26.65        0.55     23.82      0.56
+   v2        edas    5.73  -0.14 -0.72  0.26 -1.45  0.57    1.00 0.77 0.00       26.99        0.51     27.18      0.52
+   v2       vikor    6.52   0.65  0.02  1.47 -0.65  2.43    0.36 0.77 0.00       20.31        0.72      8.89      0.13
+   v2    anchor_z    6.07   0.20 -0.40  0.97 -1.07  2.05    1.00 0.77 0.00        0.00        0.00      0.00      0.00
+   v2  anchor_pct    6.48   0.61 -0.09  1.62 -0.79  2.86    0.67 0.78 0.02        0.00        0.00      0.00      0.00
+   v2         pc1    6.02   0.15 -0.46  0.91 -1.13  2.01     NaN 0.78 0.00        0.00        0.00      0.00      0.00
+   v2 geometric_s    5.75  -0.12 -0.35  0.09 -0.49  0.21     NaN 0.76 0.00        0.00        0.00      0.00      0.00
+   v2   topsis_mm    6.25   0.38 -0.24  1.19 -0.90  2.15     NaN 0.77 0.00       15.05        0.41      3.97      0.10
+   v2     vikor_0    6.91   1.04  0.29  1.90 -0.43  2.95     NaN 0.71 0.00       19.98        1.17     11.38      0.17
+   v2     vikor_1    6.10   0.23 -0.40  0.98 -1.06  2.05     NaN 0.78 0.00       12.34        0.21      2.72      0.04
+suite        rule                  reading_A                 reading_B
+   v1   geometric  worse, not shown material                equivalent
+   v1      zscore                 equivalent                equivalent
+   v1       borda                 equivalent              inconclusive
+   v1    copeland                 equivalent              inconclusive
+   v1      topsis  worse, not shown material              inconclusive
+   v1        edas  worse, not shown material              inconclusive
+   v1       vikor                 equivalent              inconclusive
+   v1    anchor_z                 equivalent                equivalent
+   v1  anchor_pct better, not shown material              inconclusive
+   v1         pc1 better, not shown material                equivalent
+   v1 geometric_s  worse, not shown material                equivalent
+   v1   topsis_mm                 equivalent                equivalent
+   v1     vikor_0  worse, not shown material              inconclusive
+   v1     vikor_1                 equivalent                equivalent
+ mteb   geometric                 equivalent                equivalent
+ mteb      zscore                 equivalent                equivalent
+ mteb       borda               inconclusive              inconclusive
+ mteb    copeland                 equivalent                equivalent
+ mteb      topsis  worse, not shown material              inconclusive
+ mteb        edas                 equivalent                equivalent
+ mteb       vikor  worse, not shown material              inconclusive
+ mteb    anchor_z                 equivalent                equivalent
+ mteb  anchor_pct                 equivalent              inconclusive
+ mteb         pc1                 equivalent                equivalent
+ mteb geometric_s                 equivalent                equivalent
+ mteb   topsis_mm                 equivalent              inconclusive
+ mteb     vikor_0  worse, not shown material worse, not shown material
+ mteb     vikor_1                 equivalent                equivalent
+   v2   geometric                 equivalent                equivalent
+   v2      zscore               inconclusive              inconclusive
+   v2       borda               inconclusive              inconclusive
+   v2    copeland                 equivalent              inconclusive
+   v2      topsis                 equivalent              inconclusive
+   v2        edas                 equivalent              inconclusive
+   v2       vikor  worse, not shown material              inconclusive
+   v2    anchor_z                 equivalent              inconclusive
+   v2  anchor_pct               inconclusive              inconclusive
+   v2         pc1                 equivalent              inconclusive
+   v2 geometric_s                 equivalent                equivalent
+   v2   topsis_mm               inconclusive              inconclusive
+   v2     vikor_0  worse, not shown material              inconclusive
+   v2     vikor_1                 equivalent              inconclusive
+{
+ "v1": {
+  "replicates": 1000,
+  "random_regret": 23.933899230208333,
+  "random_ci": [
+   22.609514050979165,
+   25.403297300958336
+  ],
+  "H2": {
+   "anchor_z - zscore": {
+    "delta": -0.002118591666667946,
+    "A": [
+     -0.09236301499999791,
+     0.08999657291666638
+    ],
+    "B": [
+     -0.13825656249999968,
+     0.1248237150000006
+    ],
+    "p_holm": 0.001998001998001998
+   },
+   "anchor_pct - borda": {
+    "delta": -0.06950065694444607,
+    "A": [
+     -0.2544754774999997,
+     0.21711571524305548
+    ],
+    "B": [
+     -0.37229097402777805,
+     0.2732979978749993
+    ],
+    "p_holm": 0.001998001998001998
+   }
+  },
+  "H3": {
+   "zscore": true,
+   "borda": true,
+   "copeland": false,
+   "topsis": true,
+   "edas": true,
+   "vikor": true
+  }
+ },
+ "mteb": {
+  "replicates": 1000,
+  "random_regret": 11.443626715821429,
+  "random_ci": [
+   10.012959145767855,
+   13.230423480232142
+  ],
+  "H2": {
+   "anchor_z - zscore": {
+    "delta": 0.02327113857142793,
+    "A": [
+     -0.20489994428571398,
+     0.2919690207142857
+    ],
+    "B": [
+     -0.2697913607142854,
+     0.37585932357142876
+    ],
+    "p_holm": 0.001998001998001998
+   },
+   "anchor_pct - borda": {
+    "delta": 0.07755905154761877,
+    "A": [
+     -0.3932413838392855,
+     0.42642186624999906
+    ],
+    "B": [
+     -0.496371627678572,
+     0.4997389076785719
+    ],
+    "p_holm": 0.001998001998001998
+   }
+  },
+  "H3": {
+   "zscore": true,
+   "borda": true,
+   "copeland": false,
+   "topsis": true,
+   "edas": true,
+   "vikor": true
+  }
+ },
+ "v2": {
+  "replicates": 1000,
+  "random_regret": 23.315547296541663,
+  "random_ci": [
+   22.157927143645836,
+   24.25878054122916
+  ],
+  "H2": {
+   "anchor_z - zscore": {
+    "delta": -0.06864047916666838,
+    "A": [
+     -0.22167761666666605,
+     0.07001317708333356
+    ],
+    "B": [
+     -0.2630229220833327,
+     0.09684400041666773
+    ],
+    "p_holm": 0.001998001998001998
+   },
+   "anchor_pct - borda": {
+    "delta": -0.07410144951388364,
+    "A": [
+     -0.4088138279166664,
+     0.3352749666666648
+    ],
+    "B": [
+     -0.5045889063541692,
+     0.45934862444444363
+    ],
+    "p_holm": 0.001998001998001998
+   }
+  },
+  "H3": {
+   "zscore": true,
+   "borda": true,
+   "copeland": false,
+   "topsis": true,
+   "edas": true,
+   "vikor": true
+  }
+ }
+}
+ALL FINISHED Sun Dec 27 13:33:55 PST 2026

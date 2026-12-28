@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
+title: "Companion archive for: Choosing a Language Model from a Leaderboard: Held-Out Regret and Rank Reversal of Ten Aggregation Rules"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-27
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  Score matrices, analysis plan, code and results for a comparison of ten
+  leaderboard aggregation rules on three public suites (Open LLM Leaderboard
+  v1 and v2, MTEB). Each rule is scored on the regret of the model it picks
+  for a hidden benchmark family, and on how often it reverses a pair of
+  models when another model is removed or a near-copy is added. No model was
+  run. The upstream scores are not relicensed; see THIRD_PARTY.md.
+keywords:
+  - leaderboards
+  - large language models
+  - rank aggregation
+  - rank reversal
+  - model selection
+  - benchmark evaluation
+authors:
+  - family-names: Avula
+    given-names: Thejesh
+    orcid: "https://orcid.org/0009-0009-6219-9071"
+    affiliation: "Microsoft Corporation, Seattle, WA, USA"
+preferred-citation:
+  type: article
+  title: "Choosing a Language Model from a Leaderboard: Held-Out Regret and Rank Reversal of Ten Aggregation Rules"
+  authors:
+    - family-names: Avula
+      given-names: Thejesh
+  year: 2026
+  journal: "Manuscript submitted to Vietnam Journal of Computer Science"

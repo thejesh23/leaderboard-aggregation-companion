@@ -1,0 +1,128 @@
+{
+ "v1": {
+  "models": 6197,
+  "blocks": 265,
+  "largest_block_share": 0.3181,
+  "share_models_with_neighbour_within_0.5_on_every_family": 0.2201,
+  "median_nearest_gap": 1.152,
+  "family_spearman_min_median_max": [
+   0.696,
+   0.814,
+   0.952
+  ],
+  "family_spearman": {
+   "ARC~GSM8K": 0.814,
+   "ARC~HellaSwag": 0.952,
+   "ARC~MMLU": 0.82,
+   "ARC~TruthfulQA": 0.863,
+   "ARC~Winogrande": 0.932,
+   "GSM8K~HellaSwag": 0.735,
+   "GSM8K~MMLU": 0.819,
+   "GSM8K~TruthfulQA": 0.743,
+   "GSM8K~Winogrande": 0.767,
+   "HellaSwag~MMLU": 0.756,
+   "HellaSwag~TruthfulQA": 0.82,
+   "HellaSwag~Winogrande": 0.934,
+   "MMLU~TruthfulQA": 0.696,
+   "MMLU~Winogrande": 0.802,
+   "TruthfulQA~Winogrande": 0.779
+  },
+  "family_sd": {
+   "ARC": 11.88,
+   "GSM8K": 26.08,
+   "HellaSwag": 11.59,
+   "MMLU": 13.63,
+   "TruthfulQA": 11.55,
+   "Winogrande": 7.85
+  },
+  "median_binomial_se_points": {
+   "ARC": 1.41,
+   "GSM8K": 1.26,
+   "HellaSwag": 0.38,
+   "MMLU": 0.4,
+   "TruthfulQA": 1.73,
+   "Winogrande": 1.18
+  }
+ },
+ "mteb": {
+  "models": 130,
+  "blocks": 97,
+  "largest_block_share": 0.0615,
+  "share_models_with_neighbour_within_0.5_on_every_family": 0.0154,
+  "median_nearest_gap": 2.538,
+  "family_spearman_min_median_max": [
+   0.565,
+   0.818,
+   0.924
+  ],
+  "family_spearman": {
+   "Classification~Clustering": 0.924,
+   "Classification~PairClassification": 0.825,
+   "Classification~Reranking": 0.817,
+   "Classification~Retrieval": 0.818,
+   "Classification~STS": 0.902,
+   "Classification~Summarization": 0.658,
+   "Clustering~PairClassification": 0.766,
+   "Clustering~Reranking": 0.881,
+   "Clustering~Retrieval": 0.873,
+   "Clustering~STS": 0.856,
+   "Clustering~Summarization": 0.569,
+   "PairClassification~Reranking": 0.789,
+   "PairClassification~Retrieval": 0.743,
+   "PairClassification~STS": 0.903,
+   "PairClassification~Summarization": 0.769,
+   "Reranking~Retrieval": 0.908,
+   "Reranking~STS": 0.847,
+   "Reranking~Summarization": 0.616,
+   "Retrieval~STS": 0.824,
+   "Retrieval~Summarization": 0.565,
+   "STS~Summarization": 0.677
+  },
+  "family_sd": {
+   "Classification": 11.4,
+   "Clustering": 8.65,
+   "PairClassification": 10.31,
+   "Reranking": 3.98,
+   "Retrieval": 16.34,
+   "STS": 10.86,
+   "Summarization": 5.16
+  }
+ },
+ "v2": {
+  "models": 4373,
+  "blocks": 388,
+  "largest_block_share": 0.2177,
+  "share_models_with_neighbour_within_0.5_on_every_family": 0.1173,
+  "median_nearest_gap": 1.346,
+  "family_spearman_min_median_max": [
+   0.322,
+   0.691,
+   0.949
+  ],
+  "family_spearman": {
+   "BBH~GPQA": 0.858,
+   "BBH~IFEval": 0.606,
+   "BBH~MATH": 0.786,
+   "BBH~MMLU-Pro": 0.949,
+   "BBH~MuSR": 0.703,
+   "GPQA~IFEval": 0.468,
+   "GPQA~MATH": 0.696,
+   "GPQA~MMLU-Pro": 0.851,
+   "GPQA~MuSR": 0.691,
+   "IFEval~MATH": 0.665,
+   "IFEval~MMLU-Pro": 0.633,
+   "IFEval~MuSR": 0.322,
+   "MATH~MMLU-Pro": 0.838,
+   "MATH~MuSR": 0.493,
+   "MMLU-Pro~MuSR": 0.666
+  },
+  "family_sd": {
+   "BBH": 11.11,
+   "GPQA": 3.85,
+   "IFEval": 20.1,
+   "MATH": 14.61,
+   "MMLU-Pro": 12.53,
+   "MuSR": 4.53
+  }
+ }
+}
